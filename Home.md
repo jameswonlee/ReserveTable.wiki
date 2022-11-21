@@ -4,3 +4,5 @@
 
 [Features List](https://github.com/jameswonlee/ReserveTable/wiki/Features-List)
 
+[User Stories](https://github.com/jameswonlee/ReserveTable/wiki/User-Stories)
+
