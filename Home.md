@@ -1,3 +1,4 @@
 Welcome to the ReserveTable Wiki!
 
-[Database Schema](https://raw.githubusercontent.com/jameswonlee/ReserveTable/main/assets/database-schema.png)
+[Database Schema](https://github.com/jameswonlee/ReserveTable/wiki/Database-Schema)
+
