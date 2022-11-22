@@ -25,5 +25,5 @@
 
 # User Profiles
 * Users can view their profile information.
-* Users can edit their account details including name, address, phone number, and primary dining location.
+* Users can edit their account details including name, address, and primary dining location.
 
