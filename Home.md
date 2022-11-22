@@ -6,3 +6,5 @@
 
 [User Stories](https://github.com/jameswonlee/ReserveTable/wiki/User-Stories)
 
+[WireFrames](https://github.com/jameswonlee/ReserveTable/wiki/WireFrames)
+
