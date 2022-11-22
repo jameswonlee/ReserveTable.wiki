@@ -2,7 +2,7 @@
 
 ## Sign Up
 * As an unregistered and unauthorized user, I can sign up for the website via a sign-up form.
-* When I'm on the signup page I am able sign up by entering my email, username, first name, last name, phone number and preferred password on a clearly laid out form.
+* When I'm on the signup page I am able sign up by entering my email, username, first name, last nameand preferred password on a clearly laid out form.
 * The website would log me in upon successful completion of the sign-up form.
 * When I enter invalid data on the sign-up form the website would inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
 
@@ -28,5 +28,4 @@
 * I have the ability to edit any of my previous reviews and star ratings.
 * I also have the ability to delete my review and rating for a restaurant.
 
-## 
 
