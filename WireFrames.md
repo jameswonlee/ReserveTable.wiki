@@ -12,3 +12,8 @@
 
 ![Confirm Cancellation](https://github.com/jameswonlee/ReserveTable/blob/main/misc/wire-frames/confirm-cancellation-modal.png)
 
+![Create Review and Rating](https://github.com/jameswonlee/ReserveTable/blob/main/misc/wire-frames/create-review-and-rating.png)
+
+![Create Review](https://github.com/jameswonlee/ReserveTable/blob/main/misc/wire-frames/create-review.png)
+
+![Review Creating Confirmation](https://github.com/jameswonlee/ReserveTable/blob/main/misc/wire-frames/review-creating-confirmation.png)
