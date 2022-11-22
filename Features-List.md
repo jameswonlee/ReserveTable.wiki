@@ -10,14 +10,14 @@
 * Users can delete a reservation.
 
 # Reviews
-* Users can view reviews for a restaurant.
-* Users can leave a review for a restaurant once their experience is complete.
-* Users can edit their reviews.
-* Users can delete their reviews.
+* Users can view the reviews and star rating for a restaurant.
+* Users can leave a review and star rating for a restaurant once their experience is complete.
+* Users can edit their review and star rating.
+* Users can delete their review.
 
 # Search Bar
-* Users can search for open tables by date, time, party-size, and cuisine.
-* Users can view their search results.
+* Users can filter and search for open tables by date, time, party-size, and cuisine.
+* Users can view the results of their search.
 
 # Favorites
 * Users can mark restaurants to be added to their saved list.
