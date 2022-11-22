@@ -17,7 +17,7 @@
 
 # Search Bar
 * Users can search for open tables by date, time, party-size, and cuisine.
-* Users can view the results of their search.
+* Users can view their search results.
 
 # Favorites
 * Users can mark restaurants to be added to their saved list.
