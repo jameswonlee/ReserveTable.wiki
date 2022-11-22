@@ -1,0 +1,1 @@
+![Splash Page](https://github.com/jameswonlee/ReserveTable/blob/main/misc/wire-frames/splash-page.png)
