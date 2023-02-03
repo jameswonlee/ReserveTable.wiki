@@ -11,19 +11,15 @@
 
 # Reviews
 * Users can view the reviews and star rating for a restaurant.
-* Users can leave a review and star rating for a restaurant once their experience is complete.
+* Users can leave a review and star rating for a restaurant.
 * Users can edit their review and star rating.
 * Users can delete their review.
 
 # Search Bar
-* Users can filter and search for open tables by date, time, party-size, and cuisine.
+* Users can filter and search for restaurants by location, name or cuisine.
 * Users can view the results of their search.
 
 # Favorites
-* Users can mark restaurants to be added to their saved list.
+* Users can add restaurants to their saved list.
 * Users can remove restaurants from their saved list.
-
-# User Profiles
-* Users can view their profile information.
-* Users can edit their account details including name, address, and primary dining location.
 
