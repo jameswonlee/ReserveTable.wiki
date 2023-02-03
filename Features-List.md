@@ -15,11 +15,10 @@
 * Users can edit their review and star rating.
 * Users can delete their review.
 
-# Search Bar
-* Users can filter and search for restaurants by location, name or cuisine.
-* Users can view the results of their search.
-
 # Favorites
 * Users can add restaurants to their saved list.
 * Users can remove restaurants from their saved list.
 
+# Search Bar
+* Users can filter and search for restaurants by location, name or cuisine.
+* Users can view the results of their search.
